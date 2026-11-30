@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paddy Ballard</title>
+<meta name="description" content="Paddy Ballard, developer in Liverpool. Small tools that solve one problem well, and fixes for other people's code.">
+<style>
+  :root { --bg:#fff; --fg:#1a1a1a; --muted:#5f5f5f; --rule:#e2e2e2; --link:#0645ad; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141414; --fg:#e8e8e8; --muted:#a0a0a0; --rule:#2e2e2e; --link:#8ab4f8; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+       margin: 40px 0 12px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 17px; margin: 20px 0 2px; }
+  p { margin: 0 0 12px; }
+  ul { padding-left: 20px; margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  .muted { color: var(--muted); }
+  code { font: 15px ui-monospace, SFMono-Regular, Menlo, monospace; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Paddy Ballard</h1>
+<p class="muted">Developer in Liverpool, UK</p>
+
+<p>I build small tools that do one annoying job properly, and I fix other people's code, including code an AI tool wrote and nobody quite understands. Mostly TypeScript, Next.js and Python.</p>
+
+<h2>Things I've built</h2>
+
+<h3><a href="https://github.com/wheelgap/wheelgap">wheelgap</a></h3>
+<p>It tells you which of your Python dependencies have no prebuilt wheel for the platform you're shipping to (ARM, Alpine, Windows ARM, free-threaded 3.14t) before your Docker build finds out the hard way. There's a CLI, a GitHub Action and an MCP server, plus a <a href="https://wheelgap.github.io/tracker/">live tracker</a> covering the most popular PyPI packages. I started it and I maintain it.</p>
+
+<h3>Four tools on the Apify Store</h3>
+<ul>
+  <li><a href="https://apify.com/patrickballard/bulk-lighthouse-auditor">Bulk Lighthouse &amp; PageSpeed Audit</a>: runs real Lighthouse on a list of URLs or a whole sitemap and flags any page whose scores dropped since the last run.</li>
+  <li><a href="https://apify.com/patrickballard/broken-link-checker">Broken Link Checker</a>: crawls a site and lists every broken link, image and redirect, with the page it sits on.</li>
+  <li><a href="https://apify.com/patrickballard/document-to-markdown">Document to Markdown</a>: turns PDF, Word, PowerPoint and Excel files into clean Markdown for AI apps, split into chunks if you want them.</li>
+  <li><a href="https://apify.com/patrickballard/ats-jobs-feed">ATS Jobs Feed</a>: pulls every open job from the Greenhouse, Lever and Ashby boards you choose into one table, or just the new ones since your last run.</li>
+</ul>
+
+<h3><a href="https://github.com/patrickballard/handoff">Handoff</a></h3>
+<p>A Jira app, built on Atlassian Forge for Codegeist 2026. It checks whether a coding agent could actually finish an issue, keeps a log of what the team has already decided, and hands Claude Code, Cursor and Rovo the same context through MCP tools.</p>
+
+<h3>Smaller things</h3>
+<ul>
+  <li><a href="https://github.com/patrickballard/shipwarden">shipwarden</a>: <code>npx shipwarden</code> checks apps built with Lovable, Bolt, Cursor or v0 for the usual mistakes, like Supabase tables anyone can edit and keys left in the browser.</li>
+  <li><a href="https://perpbook.vercel.app">perpbook</a>: a free trading journal for Hyperliquid. Paste a wallet and it rebuilds every trade with real profit and loss after fees.</li>
+  <li><a href="https://patrickballard.github.io/claude-ferry/">claude-ferry</a>: moves conversations between claude.ai and Claude Code.</li>
+</ul>
+
+<h2>Open source</h2>
+<p><a href="https://github.com/CapSoftware/Cap/pulls?q=is%3Apr+author%3Apatrickballard+is%3Amerged">30 merged pull requests to Cap</a>, the open source Loom alternative: bug fixes, SEO fixes and permission checks across the web app, desktop app and extension.</p>
+<p>Also merged: <a href="https://github.com/internetarchive/openlibrary/pull/14003">Open Library</a>, ccxt, claude-mem, GitHub's spec-kit, ormsgpack and rpds.</p>
+
+<h2>Security research</h2>
+<p>I've found and privately reported two vulnerabilities in WordPress plugins. I'll write them up here once they're fixed and public.</p>
+
+<h2>Get in touch</h2>
+<p>If something's broken, or you want something small built, email me with what it should do and I'll reply with a plan and a fixed price.</p>
+<ul>
+  <li><a href="mailto:paddybefc@gmail.com">paddybefc@gmail.com</a></li>
+  <li><a href="https://github.com/patrickballard">github.com/patrickballard</a></li>
+</ul>
+
+</main>
+</body>
+</html>
